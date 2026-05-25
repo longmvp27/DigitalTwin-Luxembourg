@@ -4,7 +4,6 @@ import { Touch, useEffect, useRef, useState } from "react";
 import * as Cesium from "cesium";
 import "cesium/Build/Cesium/Widgets/widgets.css";
 import gsap from "gsap";
-import ThreeToCesium from "three-to-cesium";
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/Addons.js";
 
